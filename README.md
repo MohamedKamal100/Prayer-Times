@@ -1,16 +1,146 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🕌 Prayer Times App
 
-Currently, two official plugins are available:
+A modern and responsive Prayer Times application built with **React + Vite**.  
+Easily view daily prayer times for different Egyptian cities with a clean Islamic-inspired UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<br>
 
-## React Compiler
+![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-8-purple?style=for-the-badge&logo=vite)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript)
+![CSS3](https://img.shields.io/badge/CSS3-Modern-blue?style=for-the-badge&logo=css3)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🕌 Display daily prayer times.
+- 📍 Choose between multiple Egyptian cities.
+- 📅 Show today's date.
+- ⏰ 12-hour time format (AM / PM).
+- 🎨 Modern Glassmorphism UI.
+- 📱 Fully Responsive Design.
+- ⚡ Fast performance with Vite.
+
+---
+
+## 📸 Preview
+
+<p align="center">
+
+<img src="./preview.png" width="900"/>
+
+</p>
+
+> Replace **preview.png** with a screenshot of your project.
+
+---
+
+## 🛠️ Built With
+
+- ⚛️ React
+- ⚡ Vite
+- 🎨 CSS3
+- 🌐 Prayer Times API (Aladhan)
+- 🎯 React Icons
+
+---
+
+## 📂 Project Structure
+
+```bash
+Prayer-Times/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── Components/
+│   │     └── Prayer.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/MohamedKamal100/Prayer-Times.git
+```
+
+```bash
+cd Prayer-Times
+```
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌍 Live Demo
+
+👉 **GitHub Pages**
+
+```
+https://mohamedkamal100.github.io/Prayer-Times/
+```
+
+---
+
+## 📦 Build
+
+```bash
+npm run build
+```
+
+---
+
+## 🚀 Deploy
+
+```bash
+npm run deploy
+```
+
+---
+
+## 💡 Future Improvements
+
+- 🌙 Dark Mode
+- 📍 Detect User Location Automatically
+- ⏳ Next Prayer Countdown
+- 🔔 Prayer Notifications
+- 🌄 Dynamic Background Based on Time
+- 🌍 More Countries Support
+
+---
+
+## 👨‍💻 Author
+
+### Mohamed Kamal
+
+- GitHub: https://github.com/MohamedKamal100
+
+---
+
+<div align="center">
+
+### ⭐ If you like this project, don't forget to leave a Star ⭐
+
+Made with ❤️ using React & Vite
+
+</div>
